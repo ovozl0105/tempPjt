@@ -6,7 +6,7 @@ public class For {
 	
 	public static void main(String[] args) {
 		
-		Scanner scanner = new Scanner(System.in);
+		
 		
 		/*
 		1. 속도위반 경고하기
@@ -14,23 +14,33 @@ public class For {
 		 *     사용자가 현재 속도를 입력하면 속도 위반인지 아닌지 출력합니다.
 		*/
 		/*
-		int a = 51;
+		int a = scanner.nextInt();
 		if (a > 50) {
 			System.out.println("속도위반");
-		}
+		} else {
+			system.out.println("정상속도");
 		/*
 		/*
 		 * Q2) 짝/홀 구분하기
 		 *     사용자가 정수를 입력하면 짝수 인지 홀수 인지 출력합니다.
 		 */
+		/*Scanner scanner = new Scanner(System.in);
+		int b = scanner.nextInt();
 		
+		if (b % 2 == 0) {
+			System.out.println("짝수");
+		} else {
+			System.out.println("홀수");
+		}
 		
+		scanner.close();
+		*/
 		/* 
 		 * Q3) 시험 통과 실패 구분하기
 		 *     사용자가 자신의 시험 성적을 입력한 후 점수가 80이상이면 통과 그렇지 않으면 실패를 출력하자!
 		 */
 		/*
-		int b = 80;
+		int = 
 		if (b >= 80) {
 			System.out.println("통과");
 			
@@ -45,13 +55,14 @@ public class For {
 		 *     - 기계 온도가 40 이상이면 ‘팬(Fan) 가동’을 출력한다.
 		 *     - 기계 온도가 40 미만이면 ‘팬(Fan) 중지’를 출력한다.
 		 */
-		int c = 39;
+		/*
+		int c = scanner.nextInt();
 		if (c >= 40) {
 			System.out.println("팬(Fan) 가동");
 	
 		} else
 			System.out.println("팬(Fan) 중지");
-		
+		*/
 		/*
 		 * Q5) 자동 주문 시스템 만들기
 		 *     다국어를 지원하는 식당에서 사용할 자동 주문 시스템을 만들고자 합니다.
