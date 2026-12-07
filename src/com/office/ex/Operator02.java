@@ -39,12 +39,12 @@ public class Operator02 {
 		System.out.println("result: " + result); // 0
 		
 		/*
-		result = data++;         자동증감연산자(++)가 후위에 있다 
+		result = data++;         자동증감연산자(++)가 후위에 있다  값을 출력 한 후 1을 증가시킴 
 		System.out.println("result: " + result); // 10 
 		System.out.println("data: " + data); // 11
 		*/
 		
-		result = ++data;          // 자동증감연산자(++)가 전위에 있다 
+		result = ++data;          // 자동증감연산자(++)가 전위에 있다  1증가 시킨후 출력 
 		System.out.println("result: " + result); // 11
 		System.out.println("data: " + data); // 11
 		

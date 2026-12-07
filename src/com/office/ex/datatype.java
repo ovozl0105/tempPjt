@@ -1,6 +1,6 @@
 package com.office.ex;
 
-public class datatype {
+public class Datatype {
 	public static void main(String[] args) {
 		
 		/*

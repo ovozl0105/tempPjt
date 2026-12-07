@@ -1,3 +1,4 @@
+
 package com.office.ex;
 
 public class Loop_for {
@@ -16,12 +17,12 @@ public class Loop_for {
 		 * }
 		 */
 		// 1 ~ 10까지의 정수를 출력하자 (1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
-		for (int i = 1; i <= 10; i+= 2) {
+		for (int i = 1; i <= 10; i+= 1) {
 			System.out.println("i: " + i);
 		}
 		
 		// 사용자가 원하는 구구단을 출력하자!
-		int userData = 12; 
+		int userData = 1; 
 		for (int i = 1; i < 10; i++) {
 			System.out.printf("%d * %d = %d\n", userData, i, (userData * i));
 		}

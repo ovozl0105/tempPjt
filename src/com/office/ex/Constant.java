@@ -26,7 +26,7 @@ public class Constant {
 		final int NUMBER3 ; // 선언
 		NUMBER3 = 20;
 		
-		final int PENCIL_PRICE = 1000; //컨트롤+쉬프트+X ,
+		final int PENCIL_PRICE = 1000; //컨트롤+쉬프트+X 소문자를 대문자로 모두 변환
 		final float STUDENT_HEGHT = 175.5f;
 		final char GRADE = 'A';
 		final String COUNTRY = "Korea";

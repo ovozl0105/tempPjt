@@ -20,7 +20,7 @@ public class Loof__while {
 		while (num1 < 10) {
 			System.out.println("num1: " + num1);
 			num1++; 
-			//num1++;를 주석처리하면 무한루프에 빠진다 
+			//num1++;을 주석처리하면 무한루프에 빠진다 
 		*/
 		
 		/*

@@ -27,15 +27,15 @@ public class Operator01 {
 //		System.out.println("n1 + n2 = " + (n1 + n2)); // n1 + n2 = 30
 		
 		// 1-2, 뺄셈 연산자(-)
-		System.out.println("n1 - n2 = " + (n1 - n2)); // n1 - n2 = -10
+//		System.out.println("n1 - n2 = " + (n1 - n2)); // n1 - n2 = -10
 		
 		// 1-3, 곱셈 연산자(*)
-		System.out.println("n1 * n2 = " + (n1* n2)); // n1 * n2 = 200
+//		System.out.println("n1 * n2 = " + (n1* n2)); // n1 * n2 = 200
 		
 		// 1-4, 나눗셈 연산자(/)
-		System.out.println("n1 / n2 = " + ((double)n1 / n2)); // n1 / n2 = 0.5 
+//		System.out.println("n1 / n2 = " + ((double)n1 / n2)); // n1 / n2 = 0.5 
 		
-		System.out.println("0 / 10 = " + (0 / 10)); // 0 / 10 = 0
+//		System.out.println("0 / 10 = " + (0 / 10)); // 0 / 10 = 0
 //		System.out.println("10 / 0 = " + (10 / 0)); // 10 / 0 = 에러
 		//세상의 어떠한 수도 0으로 나눌 수 없다 
 		
